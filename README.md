@@ -24,6 +24,11 @@ If y represents the dependent variable and x the independent variable, this rela
 ![image](https://github.com/ramjan1729/Correlation_Regression/assets/103921593/9eb48cbf-8ca3-4cd9-8440-ff45fd98333e)
 
 
-# Result
+# Output :
 
-# Output 
+<img width="1060" height="672" alt="image" src="https://github.com/user-attachments/assets/8359a2ae-0bcb-4ded-84fc-5c4644c73b68" />
+
+
+# Result : 
+
+The program has been executed successfully.
